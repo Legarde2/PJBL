@@ -1,0 +1,8 @@
+.containerDataList {
+    display: flex;
+    flex-wrap: wrap; /* Faz os cards irem para o lado */
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
